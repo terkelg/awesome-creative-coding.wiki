@@ -10,3 +10,5 @@ Add:
 
 Add frameworks: Pixi, p5.js, http://paperjs.org/
 https://github.com/kangax/fabric.js
+
+Sort by Desktop and Web Frameworks
