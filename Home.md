@@ -9,3 +9,4 @@ Add:
 - http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
 
 Add frameworks: Pixi, p5.js, http://paperjs.org/
+https://github.com/kangax/fabric.js
