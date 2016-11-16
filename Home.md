@@ -7,3 +7,5 @@ Add:
 - http://d.hatena.ne.jp/hanecci/20131005/p1
 - http://www.iquilezles.org/www/material/nvscene2008/rwwtt.pdf
 - http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
+
+Add frameworks: Pixi, p5.js, http://paperjs.org/
