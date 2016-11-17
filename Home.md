@@ -17,6 +17,10 @@ Add:
 - http://www.hugi.scene.org/online/hugi37/hugi%2037%20-%20coding%20adok%20on%20ray%20casting,%20ray%20tracing,%20ray%20marching%20and%20the%20like.htm
 - https://www.clicktorelease.com/talks/scotlandjs-2015/#0
 - https://egghead.io/courses/create-3d-graphics-in-javascript-using-webgl
+- http://glslsandbox.com/
+- http://glslb.in/
+- https://transcranial.github.io/keras-js/
+- https://github.com/stackgl/glsl-lighting-walkthrough
 
 Add frameworks: Pixi, p5.js, http://paperjs.org/
 https://github.com/kangax/fabric.js
