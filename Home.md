@@ -2,7 +2,10 @@ To add:
 - http://www.cdglabs.org/Shadershop/
 - http://d.hatena.ne.jp/hanecci/20131005/p1
 - http://www.iquilezles.org/www/material/nvscene2008/rwwtt.pdf
-- http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
 - https://github.com/spite/THREE.FBOHelper
 - http://www.hugi.scene.org/online/hugi37/hugi%2037%20-%20coding%20adok%20on%20ray%20casting,%20ray%20tracing,%20ray%20marching%20and%20the%20like.htm
 - https://www.clicktorelease.com/talks/scotlandjs-2015/#0
+
+
+http://iquilezles.org/www/articles/smin/smin.htm
+http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
