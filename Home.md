@@ -9,6 +9,12 @@ Add:
 - http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
 - http://store.steampowered.com/app/314720/
 - https://brunoimbrizi.github.io/webexpo-2016/dist/
+- https://www.openprocessing.org/
+- https://www.dwitter.net/
+- http://davidscottlyons.com/threejs/presentations/frontporch14/
+- https://github.com/naptha/tesseract.js
+- https://github.com/spite/THREE.FBOHelper
+- http://www.hugi.scene.org/online/hugi37/hugi%2037%20-%20coding%20adok%20on%20ray%20casting,%20ray%20tracing,%20ray%20marching%20and%20the%20like.htm
 
 Add frameworks: Pixi, p5.js, http://paperjs.org/
 https://github.com/kangax/fabric.js
