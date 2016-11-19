@@ -10,3 +10,9 @@ http://fyprocessing.tumblr.com/
 
 http://iquilezles.org/www/articles/smin/smin.htm
 http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
+
+http://blog.2pha.com/experimenting-threejs-shaders-and-shadermaterial
+
+http://ibreakdownshaders.blogspot.com.au/
+https://www.udacity.com/course/viewer#!/c-cs291/l-124106597/m-176585793
+https://csantosbh.wordpress.com/2014/01/09/custom-shaders-with-three-js-uniforms-textures-and-lighting/
