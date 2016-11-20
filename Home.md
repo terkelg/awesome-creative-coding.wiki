@@ -23,4 +23,7 @@ https://www.youtube.com/playlist?list=PLW3Zl3wyJwWMpFSRpeMmSBGDShbkiV1Cq
 
 https://bost.ocks.org/mike/algorithms/
 
+Now what?
+Go here for more advance stuff:
 https://github.com/mattdesl/graphics-resources (Ups, hadn't seen this when I started this list)
+https://github.com/jbhuang0604/awesome-computer-vision
