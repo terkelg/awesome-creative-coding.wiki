@@ -20,3 +20,5 @@ https://csantosbh.wordpress.com/2014/01/09/custom-shaders-with-three-js-uniforms
 https://classroom.udacity.com/courses/cs291
 
 https://www.youtube.com/playlist?list=PLW3Zl3wyJwWMpFSRpeMmSBGDShbkiV1Cq
+
+https://bost.ocks.org/mike/algorithms/
