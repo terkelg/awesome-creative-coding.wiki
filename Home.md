@@ -22,3 +22,5 @@ https://classroom.udacity.com/courses/cs291
 https://www.youtube.com/playlist?list=PLW3Zl3wyJwWMpFSRpeMmSBGDShbkiV1Cq
 
 https://bost.ocks.org/mike/algorithms/
+
+https://github.com/mattdesl/graphics-resources (Ups, hadn't seen this when I started this list)
