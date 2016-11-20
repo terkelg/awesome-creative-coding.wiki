@@ -13,3 +13,6 @@
 
 ## Physics 
 http://brm.io/matter-js/
+
+## Maybe?
+- https://github.com/mrdoob/three.js/wiki/Uniforms-types
