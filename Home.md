@@ -9,7 +9,7 @@
 - https://csantosbh.wordpress.com/2014/01/09/custom-shaders-with-three-js-uniforms-textures-and-lighting/
 - https://www.youtube.com/playlist?list=PLW3Zl3wyJwWMpFSRpeMmSBGDShbkiV1Cq
 - https://bost.ocks.org/mike/algorithms/
-
+- https://egghead.io/courses/learn-html5-graphics-and-animation
 
 ## Physics 
 http://brm.io/matter-js/
