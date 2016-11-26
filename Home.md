@@ -6,6 +6,7 @@
 - https://www.clicktorelease.com/talks/scotlandjs-2015/#0
 - http://blog.2pha.com/experimenting-threejs-shaders-and-shadermaterial
 - https://github.com/stackgl/glsl-lighting-walkthrough
+- http://matrixmultiplication.xyz/ (tools)
 
 ## Physics 
 http://brm.io/matter-js/
