@@ -4,7 +4,6 @@
 - https://github.com/spite/THREE.FBOHelper
 - http://www.hugi.scene.org/online/hugi37/hugi%2037%20-%20coding%20adok%20on%20ray%20casting,%20ray%20tracing,%20ray%20marching%20and%20the%20like.htm
 - https://www.clicktorelease.com/talks/scotlandjs-2015/#0
-- http://blog.2pha.com/experimenting-threejs-shaders-and-shadermaterial
 - https://github.com/stackgl/glsl-lighting-walkthrough
 - http://matrixmultiplication.xyz/ (tools)
 
