@@ -6,6 +6,7 @@
 - https://www.clicktorelease.com/talks/scotlandjs-2015/#0
 - https://github.com/stackgl/glsl-lighting-walkthrough
 - http://matrixmultiplication.xyz/ (tools)
+- http://programmedlessons.org/VectorLessons/
 
 ## Physics 
 http://brm.io/matter-js/
