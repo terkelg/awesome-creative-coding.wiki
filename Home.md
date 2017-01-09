@@ -1,4 +1,5 @@
 ## To add:
+- https://soulwire.co.uk/math-for-motion/
 - http://d.hatena.ne.jp/hanecci/20131005/p1
 - http://www.iquilezles.org/www/material/nvscene2008/rwwtt.pdf
 - https://github.com/spite/THREE.FBOHelper
