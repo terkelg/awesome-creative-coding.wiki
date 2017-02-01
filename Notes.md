@@ -15,3 +15,4 @@ http://brm.io/matter-js/
 - https://github.com/mrdoob/three.js/wiki/Uniforms-types
 - http://www.cs.cmu.edu/afs/cs/academic/class/15462-f10/www/lec_slides/glslref.pdf
 - https://www.opengl.org/wiki/OpenGL_Shading_Language
+- MadMapper, VJ Tools.
