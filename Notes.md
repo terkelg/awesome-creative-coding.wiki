@@ -1,4 +1,5 @@
 # Notes
+- http://setosa.io/ev/sine-and-cosine/
 - http://setosa.io/ev/image-kernels/
 - https://medium.com/@necsoft/three-js-101-hello-world-part-1-443207b1ebe1
 - http://d.hatena.ne.jp/hanecci/20131005/p1
