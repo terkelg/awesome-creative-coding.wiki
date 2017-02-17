@@ -2,6 +2,7 @@
 - http://setosa.io/ev/sine-and-cosine/
 - http://setosa.io/ev/image-kernels/
 - http://funprogramming.org/
+- https://imaginary-institute.com/index.html
 - https://medium.com/@necsoft/three-js-101-hello-world-part-1-443207b1ebe1
 - http://d.hatena.ne.jp/hanecci/20131005/p1
 - http://www.iquilezles.org/www/material/nvscene2008/rwwtt.pdf
@@ -9,7 +10,7 @@
 - http://www.hugi.scene.org/online/hugi37/hugi%2037%20-%20coding%20adok%20on%20ray%20casting,%20ray%20tracing,%20ray%20marching%20and%20the%20like.htm
 - https://www.clicktorelease.com/talks/scotlandjs-2015/#0
 - http://programmedlessons.org/VectorLessons/ 
-http://brm.io/matter-js/
+- http://brm.io/matter-js/
 
 ## Maybe
 - https://github.com/mrdoob/three.js/wiki/Uniforms-types
