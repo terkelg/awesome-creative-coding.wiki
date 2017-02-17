@@ -15,3 +15,8 @@
 - http://echophon.tumblr.com/
 - http://p5art.tumblr.com/
 - http://ravenkwok.tumblr.com/
+
+## To add 4 sure
+- https://www.youtube.com/channel/UCEklP9iLcpExB8vp_fWQseg
+- https://www.youtube.com/channel/UCDk9-aPr8zQzwi4ylnuoJ6w
+- http://www.adriancourreges.com/blog/
