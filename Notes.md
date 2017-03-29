@@ -21,3 +21,4 @@
 - https://www.youtube.com/channel/UCEklP9iLcpExB8vp_fWQseg
 - https://www.youtube.com/channel/UCDk9-aPr8zQzwi4ylnuoJ6w
 - http://www.adriancourreges.com/blog/
+- http://www-cs-students.stanford.edu/~amitp/gameprog.html
