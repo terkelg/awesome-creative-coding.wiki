@@ -18,6 +18,7 @@
 - http://ravenkwok.tumblr.com/
 
 ## To add 4 sure
+- http://antongerdelan.net/teaching/3dprog1/maths_cheat_sheet.pdf
 - http://docs.gl/
 - http://antongerdelan.net/opengl/shaders.html
 - https://www.youtube.com/watch?v=IKSTo_0pB28&index=51&list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr
