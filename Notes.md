@@ -18,6 +18,9 @@
 - http://ravenkwok.tumblr.com/
 
 ## To add 4 sure
+- https://www.youtube.com/watch?v=IKSTo_0pB28&index=51&list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr
+- https://www.futurelearn.com/courses/creative-coding/
+- https://www.khanacademy.org/computing/computer-programming/programming-natural-simulations
 - https://www.youtube.com/channel/UCEklP9iLcpExB8vp_fWQseg
 - https://www.youtube.com/channel/UCDk9-aPr8zQzwi4ylnuoJ6w
 - http://www.adriancourreges.com/blog/
