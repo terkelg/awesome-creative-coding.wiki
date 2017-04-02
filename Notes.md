@@ -29,3 +29,7 @@
 - https://www.youtube.com/channel/UCDk9-aPr8zQzwi4ylnuoJ6w
 - http://www.adriancourreges.com/blog/
 - http://www-cs-students.stanford.edu/~amitp/gameprog.html
+
+## Other lists:
+- https://github.com/eug/awesome-opengl
+- https://github.com/sjfricke/awesome-webgl
