@@ -3,3 +3,4 @@
 - http://www.kevs3d.co.uk/dev/shaders/
 - http://www.pouet.net/topic.php?which=7931&page=1
 - https://jackschaedler.github.io/circles-sines-signals/
+- http://web.cse.ohio-state.edu/~wang.3602/courses/cse5542-2013-spring/13-GLSL.pdf
