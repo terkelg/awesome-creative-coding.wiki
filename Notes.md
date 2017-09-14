@@ -4,3 +4,4 @@
 - http://www.pouet.net/topic.php?which=7931&page=1
 - https://jackschaedler.github.io/circles-sines-signals/
 - http://web.cse.ohio-state.edu/~wang.3602/courses/cse5542-2013-spring/13-GLSL.pdf
+- http://orion.lcg.ufrj.br/WebGL/slides/Week_10/pingpong.pdf
