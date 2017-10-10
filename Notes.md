@@ -1,3 +1,6 @@
+# Add
+- https://github.com/PAIR-code/deeplearnjs
+
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
 - http://www.kevs3d.co.uk/dev/shaders/
