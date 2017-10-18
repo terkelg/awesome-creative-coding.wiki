@@ -1,5 +1,6 @@
 # Add
 - https://github.com/PAIR-code/deeplearnjs
+- https://www.youtube.com/playlist?list=PLxaZqnd-OQM7Y0lfe7h2cjlQAm5O9_6UL
 
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
