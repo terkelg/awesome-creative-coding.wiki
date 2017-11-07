@@ -1,9 +1,5 @@
 # Add
 - https://github.com/PAIR-code/deeplearnjs
-- https://www.youtube.com/playlist?list=PLxaZqnd-OQM7Y0lfe7h2cjlQAm5O9_6UL
-- https://www.youtube.com/watch?v=4k9wTfxfkJU
-- http://how-we-do-this-shit.com/
-- http://apoorvaj.io/exploring-bump-mapping-with-webgl.html
 
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
