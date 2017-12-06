@@ -3,6 +3,7 @@
 - https://www.bit-101.com/blog/2017/10/23/flow-fields-part-i/
 - https://www.bit-101.com/blog/2017/10/28/flow-fields-part-ii/
 - https://codepen.io/DonKarlssonSan/post/particles-in-simplex-noise-flow-field
+- https://www.youtube.com/watch?v=xWCZiksqCGA
 
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
