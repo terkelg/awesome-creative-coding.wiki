@@ -3,6 +3,7 @@
 - https://ml5js.org/
 - https://modelzoo.co/
 - http://www.neilblevins.com/cg_education/procedural_noise/procedural_noise.html
+- https://eev.ee/blog/2016/05/29/perlin-noise/
 
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
