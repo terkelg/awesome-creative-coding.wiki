@@ -2,6 +2,7 @@
 - https://github.com/PAIR-code/deeplearnjs
 - https://ml5js.org/
 - https://modelzoo.co/
+- http://www.neilblevins.com/cg_education/procedural_noise/procedural_noise.html
 
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
