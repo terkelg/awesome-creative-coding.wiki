@@ -1,12 +1,3 @@
-# Add
-- https://github.com/PAIR-code/deeplearnjs
-- https://ml5js.org/
-- https://modelzoo.co/
-- http://www.neilblevins.com/cg_education/procedural_noise/procedural_noise.html
-- https://eev.ee/blog/2016/05/29/perlin-noise/
-- https://pomax.github.io/bezierinfo/
-- https://www.3dkingdoms.com/weekly/weekly.php
-
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
 - http://www.kevs3d.co.uk/dev/shaders/
