@@ -1,5 +1,6 @@
 # Add
 - https://www.gamedev.net/articles/programming/math-and-physics/practical-use-of-vector-math-in-games-r2968/
+- http://zenbullets.com/book.php
 
 # Maybe:
 - https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
