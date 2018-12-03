@@ -14,4 +14,3 @@ https://github.com/auduno/clmtrackr
 https://github.com/Tonejs/Tone.js
 https://www.tensorflow.org/
 https://github.com/transcranial/keras-js
-http://www.wekinator.org/
